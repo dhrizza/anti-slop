@@ -150,5 +150,16 @@ const SOURCES = [
       title: "Tim Wears a Bear Suit in Moscow (Wait But Why in Russia)",
       url: "https://youtu.be/WIF4NE0ZsDI"
     }
+  },
+  {
+    name: "Fleming Yachts",
+    quadrant: "unseen-quality",
+    channelUrl: "https://www.youtube.com/channel/UCGKyS8Tfwc9AwEos6VSWgIg",
+    channelAvatar: "https://yt3.ggpht.com/ytc/AIdro_mk4ywurzPbHFaU7GgA0qSmPw2Z8EmcTIkfEHZ3U1FK9A=s900-c-k-c0x00ffffff-no-rj",
+    comment: "20-somethings go across africa in a beat up vehicle while it's transitioning from being colonized to free",
+    content: {
+      title: "Crossing Africa and the Sahara by Truck",
+      url: "https://youtu.be/PtG6niRiRXk"
+    }
   }
 ];

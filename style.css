@@ -52,6 +52,7 @@ em{font-family:var(--serif);font-style:italic}
 .cell.tl.highlighted{background:#f3f1ec;box-shadow:inset 0 0 0 2px var(--ink)}
 .axis{position:absolute;font-family:var(--mono);font-size:.6rem;letter-spacing:.05em;text-transform:uppercase;color:var(--ink-faint);white-space:nowrap}
 .axis-y{left:-132px;top:50%;transform:translateY(-50%) rotate(-90deg)}
+.axis-y .axis-arrow.up{display:inline-block;transform:rotate(90deg)}
 .axis-x{left:50%;transform:translateX(-50%);bottom:-30px}
 .map-cap{color:var(--ink-faint);font-family:var(--mono);font-size:.68rem;letter-spacing:.04em;margin-top:48px;text-align:center}
 .tagline{color:var(--ink-faint);font-family:var(--serif);font-style:italic;text-align:center;font-size:1.05rem;margin-top:14px}
