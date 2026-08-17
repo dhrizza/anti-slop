@@ -12,18 +12,41 @@
     'seen-slop':'The slop'
   };
 
+  function contentHalf(c){
+    if(c && c.title){
+      return `<a class="slot-link" href="${c.url}" target="_blank" rel="noopener">${c.title}</a>`;
+    }
+    return `<span class="slot-empty">— add a piece of content —</span>`;
+  }
+  function channelHalf(ch){
+    if(ch){
+      return `<a class="slot-link" href="${ch}" target="_blank" rel="noopener">${ch}</a>`;
+    }
+    return `<span class="slot-empty">— add the channel —</span>`;
+  }
+
   function render(filter){
     const items = SOURCES.filter(s => filter==='all' || s.quadrant===filter);
     if(items.length===0){ list.innerHTML=''; empty.hidden=false; return; }
     empty.hidden=true;
     list.innerHTML = items.map((s,i)=>`
       <article class="source">
-        <div class="source-num">${String(i+1).padStart(2,'0')}</div>
-        <div class="source-body">
-          <h3><a href="${s.url}" target="_blank" rel="noopener">${s.name}</a></h3>
-          <p class="source-desc">${s.desc}</p>
+        <div class="source-head">
+          <span class="source-num">${String(i+1).padStart(2,'0')}</span>
+          <h3>${s.name}</h3>
+          <span class="source-tag">${LABEL[s.quadrant]||s.quadrant}</span>
         </div>
-        <div class="source-tag">${LABEL[s.quadrant]||s.quadrant}</div>
+        <p class="source-desc">${s.desc}</p>
+        <div class="split">
+          <div class="split-half">
+            <span class="split-label mono">piece of content</span>
+            <span class="slot">${contentHalf(s.content)}</span>
+          </div>
+          <div class="split-half">
+            <span class="split-label mono">their channel</span>
+            <span class="slot">${channelHalf(s.channel)}</span>
+          </div>
+        </div>
       </article>`).join('');
   }
 
