@@ -12,24 +12,21 @@
     return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
   }
 
-  // content half: thumbnail only
+  // content half: thumbnail + video title
   function contentHalf(c){
     const thumb = videoThumb(c.url);
     return `
       <a class="thumb" href="${esc(c.url)}" target="_blank" rel="noopener">
         ${thumb ? `<img src="${thumb}" alt="" loading="lazy">` : '<span class="th-icon">▶</span>'}
+        <span class="slot-link">${esc(c.title)}</span>
       </a>`;
   }
 
-  // channel half: avatar + handle
+  // channel half: avatar only (name already shown as heading above)
   function channelHalf(s){
-    const last = s.channelUrl.split('/').pop();
-    // show the @handle if present, otherwise the source name (not the raw ID)
-    const handle = (last.startsWith('@')) ? last : s.name;
     return `
       <a class="thumb" href="${esc(s.channelUrl)}" target="_blank" rel="noopener">
         ${s.channelAvatar ? `<img class="avatar" src="${esc(s.channelAvatar)}" alt="" loading="lazy">` : '<span class="th-icon">◎</span>'}
-        <span class="slot-link">${esc(handle)}</span>
       </a>`;
   }
 
