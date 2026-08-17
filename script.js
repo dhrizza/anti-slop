@@ -14,21 +14,17 @@
   };
 
   function render(filter){
-    const items = SOURCES.filter(s =>
-      filter==='all' || s.quadrant===filter
-    );
+    const items = SOURCES.filter(s => filter==='all' || s.quadrant===filter);
     if(items.length===0){ list.innerHTML=''; empty.hidden=false; return; }
     empty.hidden=true;
-    list.innerHTML = items.map(s=>`
+    list.innerHTML = items.map((s,i)=>`
       <article class="source">
-        <div class="source-meta">
-          <span class="source-tag">${LABEL[s.quadrant]||s.quadrant}</span>
-          <a class="source-link" href="${s.url}" target="_blank" rel="noopener">visit ↗</a>
-        </div>
+        <div class="source-num">${String(i+1).padStart(2,'0')}</div>
         <div class="source-body">
           <h3><a href="${s.url}" target="_blank" rel="noopener">${s.name}</a></h3>
           <p class="source-desc">${s.desc}</p>
         </div>
+        <div class="source-tag">${LABEL[s.quadrant]||s.quadrant}</div>
       </article>`).join('');
   }
 
