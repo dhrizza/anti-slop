@@ -1,12 +1,26 @@
 // Underrated Media, source data
-// quadrant: 'unseen-quality' | 'seen-quality' | 'unseen-slop' | 'seen-slop'
 //
-// Two halves per source:
-//   content  -> a SPECIFIC piece of content { title, url, thumb? }
-//               thumb auto-derives from the video URL if omitted.
-//   channel  -> the channel's YouTube URL + avatar image
+// QUADRANT: 'unseen-quality' | 'seen-quality' | 'unseen-slop' | 'seen-slop'
 //
-// Leave content or channel empty ("") to show a blank slot to fill later.
+// HOW THE SPLIT WORKS (important for future agents):
+// - A source with a specific piece of content renders as a TWO-column split:
+//       [ piece of content ] [ their channel ]
+// - A source WITHOUT a specific piece renders the channel FULL-WIDTH across
+//   the whole panel (no empty content slot). So the split only shows when
+//   both halves exist.
+//
+// Fields:
+//   name          required
+//   quadrant      required
+//   channelUrl    required
+//   channelAvatar optional, pull a 900px URL from the channel's page
+//   content       optional { title, url }. Omit/null to show channel full-width.
+//                 The video thumbnail auto-derives from the URL.
+//
+// To add a specific piece later: fill `content` and the layout splits
+// automatically. No other code changes needed.
+//
+// NOTE for agents: never use em dashes (character U+2014) in any file.
 
 const SOURCES = [
   {
@@ -17,8 +31,7 @@ const SOURCES = [
     content: {
       title: "Kevin Kelly: The Art of Living",
       url: "https://youtu.be/pPa2tYDjoXc"
-    },
-    desc: "Long, thoughtful conversations. Kevin Kelly on designing your own game of life, at 2,248 views."
+    }
   },
   {
     name: "Mercatus Center",
@@ -28,31 +41,57 @@ const SOURCES = [
     content: {
       title: "Paul Graham on Ambition, Art, and Evaluating Talent",
       url: "https://www.youtube.com/watch?v=cma-CXWT1F8"
-    },
-    desc: "Conversations with Tyler. Deep, unhurried interviews. The Paul Graham one sits at 17k views."
+    }
+  },
+  {
+    name: "Main Characters",
+    quadrant: "unseen-quality",
+    channelUrl: "https://www.youtube.com/@maincharacters",
+    channelAvatar: "https://yt3.googleusercontent.com/GneFfnv-UVkSZh7YgmxBAWhhunAFSLv5dBItR0ddIhduWZXpheYKTCTU4VDNra2hxpqRBza3rqM=s900-c-k-c0x00ffffff-no-rj",
+    content: {
+      title: "Interview with Paul Rosolie in the Amazon",
+      url: "https://youtu.be/S4JOkjfbwew"
+    }
+  },
+  {
+    name: "BBC Travel Show",
+    quadrant: "unseen-quality",
+    channelUrl: "https://www.youtube.com/@BBCTravelShow",
+    channelAvatar: "https://yt3.googleusercontent.com/ytc/AIdro_nHTasrVMaal2MMacvK2Jq74X6va67IHrhXMifUF9u-y7w=s900-c-k-c0x00ffffff-no-rj",
+    content: null
+  },
+  {
+    name: "Axios",
+    quadrant: "unseen-quality",
+    channelUrl: "https://www.youtube.com/@axios",
+    channelAvatar: "https://yt3.googleusercontent.com/ytc/AIdro_mEiSBOHT3zUGET-fXEAILCjadkWuffrvrqo9oSfcPO-ss=s900-c-k-c0x00ffffff-no-rj",
+    content: {
+      title: "Chamath Palihapitiya on AI, Facebook, and Trump",
+      url: "https://youtu.be/qLY04q3L4hA"
+    }
   },
   {
     name: "Stanford eCorner",
     quadrant: "unseen-quality",
     channelUrl: "https://www.youtube.com/@eCorner",
     channelAvatar: "https://yt3.googleusercontent.com/FrI08KCkMoaluAWywjkFSsvH-OHkgIddunJo5sqMppgBDmWpgkRtELsWb0kqe1lUVwOahYaBTQ=s900-c-k-c0x00ffffff-no-rj",
-    content: null,
-    desc: "Unhurried talks from founders, VCs and builders. Dense, practical, zero hype."
+    content: null
   },
   {
-    name: "Apple Music",
+    name: "Plain English",
     quadrant: "unseen-quality",
-    channelUrl: "https://www.youtube.com/@AppleMusic",
-    channelAvatar: "https://yt3.googleusercontent.com/7i03iZXg95RW7FUl6e2IsKAYW38PYeCLnot68lh1iRWgiPedFUNiPGd-0w00HZOcHXs9tOH3ig=s900-c-k-c0x00ffffff-no-rj",
-    content: null,
-    desc: "Beautifully shot live sessions and artist films. Stunning production, low viewership."
+    channelUrl: "https://www.youtube.com/@PlainEnglishwithDerekThompson",
+    channelAvatar: "https://yt3.googleusercontent.com/BmzsQKXazYQNyCNyHBm6lEKVsUnSbOoKJGdifB0Fm2DggEkMsuJ1C0f0WFA8XE1OcnPkK2tm1w=s900-c-k-c0x00ffffff-no-rj",
+    content: {
+      title: "Why Americans Hate Data Centers",
+      url: "https://youtu.be/RJgapKSEn1E"
+    }
   },
   {
     name: "Real Stories",
     quadrant: "unseen-quality",
     channelUrl: "https://www.youtube.com/@RealStories",
     channelAvatar: "https://yt3.googleusercontent.com/XVsObJGPeyedzNW9FNh5p1nbbxSVy9sjD5nrRnClicpVAAzIqWl0YaQY3QkIi32hOm3zccFXTQ=s900-c-k-c0x00ffffff-no-rj",
-    content: null,
-    desc: "Full-length, award-winning documentaries, including Louis Theroux, at a fraction of their deserved views."
+    content: null
   }
 ];
