@@ -40,7 +40,7 @@
   function render(){
     if(!SOURCES.length){ list.innerHTML=''; empty.hidden=false; return; }
     empty.hidden=true;
-    list.innerHTML = SOURCES.map(s=>{
+    list.innerHTML = SOURCES.slice().reverse().map(s=>{
       // WITH a specific piece: two-column split
       if(s.content && s.content.url){
         return `
