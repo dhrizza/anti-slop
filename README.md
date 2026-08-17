@@ -1,3 +1,5 @@
+Homepage: https://dhrizza.github.io/anti-slop/
+
 # The Quiet Corner
 
 An **anti-slop** index: a curated list of sources producing genuinely good, tasteful content that your algorithm won't push to you.
