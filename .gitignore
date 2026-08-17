@@ -1,0 +1,13 @@
+# Keep secrets out of the repo
+.env
+*.token
+*.secret*
+
+# OS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/

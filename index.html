@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Quiet Corner — anti-slop index of good content you never see</title>
+<meta name="description" content="An anti-slop directory: tasteful, well-crafted content the algorithm won't push to you. Cut the rage-bait, find the signal.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top">The Quiet Corner</a>
+    <nav class="nav">
+      <a href="#quadrant">The Map</a>
+      <a href="#sources">The Sources</a>
+      <a href="#about">About</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap">
+      <p class="eyebrow">Anti-slop · a curated index</p>
+      <h1 class="hero-title">Good content exists.<br><em>Your feed just won't show it to you.</em></h1>
+      <p class="hero-sub">
+        The internet is drowning in rage-bait, controversy and AI filler that the algorithm
+        loves to push. Buried underneath it is a quieter layer: tasteful, beautifully-made
+        work from careful creators that barely gets seen. This is the map to that layer.
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#sources">Browse the sources</a>
+        <a class="btn btn-ghost" href="#quadrant">See the map →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUADRANT -->
+  <section class="section" id="quadrant">
+    <div class="wrap">
+      <p class="eyebrow">The Map</p>
+      <h2 class="section-title">Where does content actually live?</h2>
+      <p class="section-sub">
+        Two axes: <strong>quality</strong> (tasteful &amp; well-made → cheap &amp; sloppy)
+        and <strong>attention</strong> (barely seen → pushed to everyone).
+        The Quiet Corner lives in the top-left — good work almost nobody sees.
+      </p>
+
+      <div class="quadrant" id="quadrant-grid">
+        <div class="q-head top">Quality ↓<span class="q-sub">tasteful → slop</span></div>
+        <div class="q-head right">Attention →<span class="q-sub">unseen → everywhere</span></div>
+
+        <!-- TL -->
+        <div class="quad q-tl" data-q="unseen-quality">
+          <span class="q-num">01</span>
+          <h3>The Quiet Corner</h3>
+          <p>Tasteful &amp; <strong>under-seen.</strong> Well-crafted work you'll almost certainly miss unless someone points you to it. <em>This is the whole point of the site.</em></p>
+        </div>
+        <!-- TR -->
+        <div class="quad q-tr" data-q="seen-quality">
+          <span class="q-num">02</span>
+          <h3>Worth Your Feed</h3>
+          <p>Tasteful &amp; <strong>widely seen.</strong> Curators doing good work and good marketing. Your algorithm will probably already push these to you.</p>
+        </div>
+        <!-- BL -->
+        <div class="quad q-bl" data-q="unseen-slop">
+          <span class="q-num">03</span>
+          <h3>The Irrelevant</h3>
+          <p>Sloppy &amp; <strong>unseen.</strong> Garbage nobody watches anyway. Not harmful — just a waste of everyone's time. Leave it be.</p>
+        </div>
+        <!-- BR -->
+        <div class="quad q-br" data-q="seen-slop">
+          <span class="q-num">04</span>
+          <h3>The Slop</h3>
+          <p>Sloppy &amp; <strong>everywhere.</strong> Rage-inducing, controversial, AI-filler engineered for engagement. The stuff we're cutting through.</p>
+        </div>
+      </div>
+      <p class="quadrant-note">Click a quadrant to filter the sources below.</p>
+    </div>
+  </section>
+
+  <!-- SOURCES -->
+  <section class="section alt" id="sources">
+    <div class="wrap">
+      <p class="eyebrow">The Sources</p>
+      <h2 class="section-title">Hand-picked, anti-slop</h2>
+      <p class="section-sub">
+        Curated sources that keep producing great work while the algorithm keeps ignoring them.
+        Filter by the map above.
+      </p>
+
+      <div class="filters" id="filters">
+        <button class="chip active" data-filter="all">All</button>
+        <button class="chip" data-filter="unseen-quality">The Quiet Corner</button>
+        <button class="chip" data-filter="seen-quality">Worth Your Feed</button>
+      </div>
+
+      <div class="source-list" id="source-list">
+        <!-- populated by script from data.js -->
+      </div>
+
+      <p class="empty-state" id="empty-state" hidden>No sources here yet — this corner is still filling up.</p>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section" id="about">
+    <div class="wrap about">
+      <div>
+        <p class="eyebrow">About</p>
+        <h2 class="section-title">Why this exists</h2>
+        <p>
+          Algorithms optimise for engagement, not for taste. Rage and controversy win because they
+          keep you watching; craft and care lose because they don't. The result is that some of the
+          best, most carefully made content on the internet — documentaries, long-form interviews,
+          institutional expertise — sits at near-zero views.
+        </p>
+        <p>
+          The Quiet Corner is an attempt to reverse one small slice of that. A living, human-curated
+          list of sources doing exceptional work that your feed won't surface. No slop. Just signal.
+        </p>
+      </div>
+      <aside class="about-aside">
+        <p class="aside-kicker">Want to nominate a source?</p>
+        <p>Open an issue on the repo and tell us what we're missing. Human taste only — no bots, no engagement bait.</p>
+        <a class="btn btn-ghost" href="https://github.com/slomobro/anti-slop" target="_blank" rel="noopener">Contribute on GitHub →</a>
+      </aside>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>The Quiet Corner</strong> — an anti-slop index. Made with care, for people who read past the rage.</p>
+  </div>
+</footer>
+
+<script src="data.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
