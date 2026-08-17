@@ -45,10 +45,9 @@ em{font-family:var(--serif);font-style:italic}
   display:grid;grid-template-columns:40px 1fr 1fr;grid-template-rows:1fr 1fr 36px;
   gap:1px;background:var(--line);border:1px solid var(--line);
   max-width:720px}
-.axis{display:flex;color:var(--ink-faint);font-family:var(--mono);font-size:.62rem;letter-spacing:.08em;text-transform:uppercase;background:var(--bg);align-items:center}
-.axis span{font-weight:400;opacity:.7;margin-left:2px}
-.axis-y{grid-column:1;grid-row:1 / 3;writing-mode:vertical-rl;transform:rotate(180deg);justify-content:center;gap:6px;white-space:nowrap}
-.axis-x{grid-column:2 / 4;grid-row:3;justify-content:center;gap:8px}
+.axis{display:flex;color:var(--ink-faint);font-family:var(--mono);font-size:.6rem;letter-spacing:.08em;text-transform:uppercase;background:var(--bg);align-items:center;justify-content:center;gap:5px;white-space:nowrap}
+.axis-y{grid-column:1;grid-row:1 / 3;writing-mode:vertical-rl;transform:rotate(-180deg);flex-direction:column}
+.axis-x{grid-column:2 / 4;grid-row:3}
 
 /* explicit quadrant placement */
 .cell.tl{grid-column:2;grid-row:1}
@@ -60,31 +59,19 @@ em{font-family:var(--serif);font-style:italic}
   border:0;text-align:left;font-family:var(--sans);
   color:var(--ink);padding:30px 26px;background:var(--bg)}
 .cell.tl.highlighted{background:#f3f1ec;box-shadow:inset 0 0 0 2px var(--ink)}
-.cell .spotlight{display:inline-block;margin-top:14px;font-family:var(--mono);font-size:.66rem;letter-spacing:.06em;text-transform:uppercase;background:var(--ink);color:#faf9f7;padding:5px 10px;border-radius:3px}
-.cell .corner{color:var(--ink-faint);font-family:var(--mono);font-size:.66rem;letter-spacing:.05em}
-.cell h3{font-family:var(--serif);font-weight:400;font-size:1.6rem;line-height:1.05;margin:14px 0 8px}
+.cell h3{font-family:var(--serif);font-weight:400;font-size:1.5rem;line-height:1.1}
 .cell p{font-size:.85rem;color:var(--ink-soft);max-width:26ch}
 .cell p em{color:var(--ink)}
 .cell:focus-visible{outline:2px solid var(--ink);outline-offset:-2px}
 
-.hint{color:var(--ink-faint);font-family:var(--mono);font-size:.68rem;letter-spacing:.05em;text-transform:uppercase;margin-top:22px}
-
 /* sources */
 .sources{padding:26px 0 90px;border-top:1px solid var(--line)}
-.filters{display:flex;gap:8px;flex-wrap:wrap;margin:44px 0 8px}
-.chip{border:1px solid var(--line);background:var(--surface);color:var(--ink-soft);padding:7px 16px;border-radius:999px;font-family:var(--mono);font-size:.7rem;letter-spacing:.05em;text-transform:uppercase;cursor:pointer;transition:all .15s}
-.chip:hover{border-color:var(--ink-strong,#999)}
-.chip.active{background:var(--ink);border-color:var(--ink);color:#fff}
 
 /* source list, editorial rows, hairline dividers */
 .source{
-  display:block;padding:28px 4px;border-bottom:1px solid var(--line)}
+  display:block;padding:26px 4px;border-bottom:1px solid var(--line)}
 .source:first-of-type{border-top:1px solid var(--line)}
-.source-head{display:flex;align-items:baseline;gap:16px}
-.source-num{font-family:var(--mono);font-size:.7rem;color:var(--ink-faint)}
-.source-head h3{font-family:var(--serif);font-weight:400;font-size:1.5rem;line-height:1.1;flex:1}
-.source-tag{font-family:var(--mono);font-size:.64rem;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-faint);white-space:nowrap}
-.source-desc{color:var(--ink-soft);font-size:.88rem;margin:10px 0 18px;max-width:56ch}
+.source-name{font-family:var(--serif);font-weight:400;font-size:1.6rem;line-height:1.1;margin-bottom:16px}
 
 /* split: content | channel */
 .split{display:grid;grid-template-columns:1fr 1fr;gap:2px;background:var(--line);border:1px solid var(--line)}
@@ -112,11 +99,9 @@ a.thumb:hover .slot-link{text-decoration-color:var(--ink)}
 @media (max-width:640px){
   .quad{grid-template-columns:30px 1fr 1fr;grid-template-rows:1fr 1fr 30px}
   .cell{padding:20px 16px}
-  .cell h3{font-size:1.25rem}
-  .source{grid-template-columns:1fr;gap:2px;padding:22px 4px}
-  .source-num,.source-tag{padding-top:0}
+  .cell h3{font-size:1.15rem}
+  .source{padding:22px 4px}
   .split{grid-template-columns:1fr}
-  .nav{display:none}
   .hero{padding:64px 0 32px}
   .display{font-size:clamp(2.4rem,11vw,3.6rem)}
 }
