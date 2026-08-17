@@ -106,5 +106,49 @@ const SOURCES = [
       title: "Places You Can Go - Afghanistan - FULL",
       url: "https://youtu.be/5_KXfZwAgbo"
     }
+  },
+  {
+    name: "JustAdamCurtis",
+    quadrant: "unseen-quality",
+    channelUrl: "https://www.youtube.com/channel/UCa1LiBedgAciIiHqBAWEo7Q",
+    channelAvatar: "https://yt3.ggpht.com/ytc/AIdro_mwJxqZg6XSP9YeM45jKjTP1F-Ks-QxI8GVJtRYGjriKtc=s900-c-k-c0x00ffffff-no-rj",
+    comment: "amazing documentary on the history of advertising/propaganda",
+    content: {
+      title: "The Century of the Self - Part 1: \u0022Happiness Machines\u0022",
+      url: "https://youtu.be/DnPmg0R1M04"
+    }
+  },
+  {
+    name: "The Legend of Tim Dillon",
+    quadrant: "unseen-quality",
+    channelUrl: "https://www.youtube.com/channel/UCFspWMJKbz8a9Xc3LJDAceA",
+    channelAvatar: "https://yt3.googleusercontent.com/QOjdcJY9A_bG8FO61bEOVrKd945yfp6mrIDwkZGVb9H9rqc4St4El_IDIouajywT2Lxj1jvvw1s=s900-c-k-c0x00ffffff-no-rj",
+    comment: "hilarious and unexpected at every turn",
+    content: {
+      title: "Tim Dillon UBER story is the best",
+      url: "https://youtu.be/44L6MlxtKXM"
+    }
+  },
+  {
+    name: "Dualistic Unity",
+    quadrant: "unseen-quality",
+    channelUrl: "https://www.youtube.com/channel/UC6XUZC8l-svcvzl07JaFx-Q",
+    channelAvatar: "https://yt3.googleusercontent.com/9VjUzQgzd5PVu8v_VMEXrRPixeIari-hqVLHR3w6vyxH7YzIvp4wHvZGWd7DTZzBHlMr8Qi3odU=s900-c-k-c0x00ffffff-no-rj",
+    comment: "unlisted video, you won't find this in the algorithm",
+    content: {
+      title: "I ate 6 weed edibles and ran 13 miles through NYC",
+      url: "https://youtu.be/0ybKdhDImOE"
+    }
+  },
+  {
+    name: "Wait But Why",
+    quadrant: "unseen-quality",
+    channelUrl: "https://www.youtube.com/channel/UCO7b5EvPM9UJLDaO_OXCQrg",
+    channelAvatar: "https://yt3.ggpht.com/ytc/AIdro_l1HAHFGmn11anYWKigcJppKVixxnKbSaAEpuas1rkdEg=s900-c-k-c0x00ffffff-no-rj",
+    comment: "wait but why writer tim urban gets into absurd situations in a place people don't usually go",
+    content: {
+      title: "Tim Wears a Bear Suit in Moscow (Wait But Why in Russia)",
+      url: "https://youtu.be/WIF4NE0ZsDI"
+    }
   }
 ];

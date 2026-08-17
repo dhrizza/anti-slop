@@ -54,6 +54,7 @@ em{font-family:var(--serif);font-style:italic}
 .axis-y{left:-132px;top:50%;transform:translateY(-50%) rotate(-90deg)}
 .axis-x{left:50%;transform:translateX(-50%);bottom:-30px}
 .map-cap{color:var(--ink-faint);font-family:var(--mono);font-size:.68rem;letter-spacing:.04em;margin-top:48px;text-align:center}
+.tagline{color:var(--ink-faint);font-family:var(--serif);font-style:italic;text-align:center;font-size:1.05rem;margin-top:14px}
 
 /* sources */
 .sources{padding:26px 0 90px;border-top:1px solid var(--line)}
