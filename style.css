@@ -57,12 +57,8 @@ em{font-family:var(--serif);font-style:italic}
 .cell.br{grid-column:3;grid-row:2}
 
 .cell{
-  border:0;text-align:left;cursor:pointer;font-family:var(--sans);
-  color:var(--ink);padding:30px 26px;
-  transition:background .2s ease;position:relative}
-.cell:hover{background:rgba(20,19,17,.03)}
-.cell.dim{opacity:.25}
-.cell.active{background:#efece5}
+  border:0;text-align:left;font-family:var(--sans);
+  color:var(--ink);padding:30px 26px;background:var(--bg)}
 .cell .corner{color:var(--ink-faint);font-family:var(--mono);font-size:.66rem;letter-spacing:.05em}
 .cell h3{font-family:var(--serif);font-weight:400;font-size:1.6rem;line-height:1.05;margin:14px 0 8px}
 .cell p{font-size:.85rem;color:var(--ink-soft);max-width:26ch}

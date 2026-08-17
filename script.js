@@ -3,7 +3,6 @@
   const list = document.getElementById('source-list');
   const empty = document.getElementById('empty');
   const chips = document.querySelectorAll('.chip');
-  const cells = document.querySelectorAll('.cell');
   let current = 'all';
 
   const LABEL = {
@@ -31,16 +30,10 @@
   function setFilter(f){
     current = f;
     chips.forEach(c=>c.classList.toggle('active', c.dataset.filter===current));
-    cells.forEach(c=>c.classList.toggle('active', c.dataset.q===current && current!=='all'));
     render(current);
   }
 
   chips.forEach(chip=>chip.addEventListener('click',()=>setFilter(chip.dataset.filter)));
-
-  cells.forEach(cell=>cell.addEventListener('click',()=>{
-    const f = cell.dataset.q;
-    setFilter(current===f ? 'all' : f);
-  }));
 
   render('all');
 })();
