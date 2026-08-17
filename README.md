@@ -1,17 +1,15 @@
-Homepage: https://dhrizza.github.io/anti-slop/
+# Underrated Media
 
-# The Quiet Corner
+Anti-slop you'd never find. A map of genuinely good, tasteful content that the algorithm won't push to you.
 
-An **anti-slop** index: a curated list of sources producing genuinely good, tasteful content that your algorithm won't push to you.
+## The map
 
-## Why
+Two axes — **quality** and **attention** — four corners:
 
-Algorithms optimise for engagement, not taste. The Quiet Corner maps content on two axes — **quality** and **attention** — and points you to the top-left: good work almost nobody sees.
-
-- **The Quiet Corner** — tasteful & under-seen. The whole point of the site.
-- **Worth Your Feed** — tasteful & widely seen. Your algorithm already shows you these.
-- **The Irrelevant** — sloppy & unseen. Leave it be.
-- **The Slop** — sloppy & everywhere. The rage-bait we're cutting through.
+- **Underrated** — tasteful & under-seen. The whole point of the site.
+- **Worth your feed** — tasteful & widely seen. Your algorithm already shows you these.
+- **Irrelevant** — sloppy & unseen. Leave it be.
+- **The slop** — sloppy & everywhere. The rage-bait we're cutting through.
 
 ## Structure
 
@@ -34,10 +32,9 @@ Add an object to `SOURCES` in `data.js`:
 ```js
 {
   name: "Channel Name",
-  quadrant: "unseen-quality",   // see tags below
+  quadrant: "unseen-quality",   // see below
   url: "https://example.com",
-  desc: "What makes it great, and why it's overlooked.",
-  why: "A one-line reason it deserves your attention."
+  desc: "What makes it great, and why it's overlooked."
 }
 ```
 
