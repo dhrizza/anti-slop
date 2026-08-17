@@ -16,6 +16,8 @@
 //   channelAvatar optional, pull a 900px URL from the channel's page
 //   content       optional { title, url }. Omit/null to show channel full-width.
 //                 The video thumbnail auto-derives from the URL.
+//   comment       optional, short editorial note shown in quotes, muted gray.
+//                 Only add a comment where it genuinely helps.
 //
 // To add a specific piece later: fill `content` and the layout splits
 // automatically. No other code changes needed.
@@ -93,5 +95,16 @@ const SOURCES = [
     channelUrl: "https://www.youtube.com/@RealStories",
     channelAvatar: "https://yt3.googleusercontent.com/XVsObJGPeyedzNW9FNh5p1nbbxSVy9sjD5nrRnClicpVAAzIqWl0YaQY3QkIi32hOm3zccFXTQ=s900-c-k-c0x00ffffff-no-rj",
     content: null
+  },
+  {
+    name: "Giulio Gallarotti",
+    quadrant: "unseen-quality",
+    channelUrl: "https://www.youtube.com/channel/UCr9GLeuGEPsIBGqdvGB4YkQ",
+    channelAvatar: "https://yt3.googleusercontent.com/i9mZqIVV3hSlRVOXTCXtvFv3xaHe47Q-xiD8vOSvYFAEOnVX4U489tKJFGjz8FD0VwfQmV7Xq1k=s900-c-k-c0x00ffffff-no-rj",
+    comment: "hilarious dude goes to a country that most people don't and professionally documents it",
+    content: {
+      title: "Places You Can Go - Afghanistan - FULL",
+      url: "https://youtu.be/5_KXfZwAgbo"
+    }
   }
 ];
