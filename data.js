@@ -84,9 +84,10 @@ const SOURCES = [
     quadrant: "unseen-quality",
     channelUrl: "https://www.youtube.com/@PlainEnglishwithDerekThompson",
     channelAvatar: "https://yt3.googleusercontent.com/BmzsQKXazYQNyCNyHBm6lEKVsUnSbOoKJGdifB0Fm2DggEkMsuJ1C0f0WFA8XE1OcnPkK2tm1w=s900-c-k-c0x00ffffff-no-rj",
+    comment: "Better source than legacy media while sharing the legacy media perspective",
     content: {
-      title: "Why Americans Hate Data Centers",
-      url: "https://youtu.be/RJgapKSEn1E"
+      title: "The End of Reading Is Here",
+      url: "https://youtu.be/YFWG2ryh35Q"
     }
   },
   {
