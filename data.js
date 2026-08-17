@@ -94,6 +94,7 @@ const SOURCES = [
     quadrant: "unseen-quality",
     channelUrl: "https://www.youtube.com/@RealStories",
     channelAvatar: "https://yt3.googleusercontent.com/XVsObJGPeyedzNW9FNh5p1nbbxSVy9sjD5nrRnClicpVAAzIqWl0YaQY3QkIi32hOm3zccFXTQ=s900-c-k-c0x00ffffff-no-rj",
+    comment: "they periodically post and delete louis theroux documentaries so it's worth subscribing to so youtube will push it to you when they post it",
     content: null
   },
   {
