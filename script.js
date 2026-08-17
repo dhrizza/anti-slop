@@ -1,4 +1,4 @@
-// Underrated Media — interactions
+// Underrated Media, interactions
 (function(){
   const list = document.getElementById('source-list');
   const empty = document.getElementById('empty');
@@ -12,17 +12,48 @@
     'seen-slop':'The slop'
   };
 
-  function contentHalf(c){
-    if(c && c.title){
-      return `<a class="slot-link" href="${c.url}" target="_blank" rel="noopener">${c.title}</a>`;
-    }
-    return `<span class="slot-empty">— add a piece of content —</span>`;
+  // Derive a YouTube video thumbnail from a watch/share URL
+  function videoThumb(url){
+    const m = url.match(/(?:v=|youtu\.be\/|shorts\/)([A-Za-z0-9_-]{11})/);
+    return m ? `https://img.youtube.com/vi/${m[1]}/hqdefault.jpg` : null;
   }
-  function channelHalf(ch){
-    if(ch){
-      return `<a class="slot-link" href="${ch}" target="_blank" rel="noopener">${ch}</a>`;
+
+  function esc(s){
+    return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+  }
+
+  // content half: thumbnail + title link, or blank slot
+  function contentHalf(c){
+    if(!c || !c.url){
+      return `
+        <div class="thumb thumb-empty">
+          <span class="th-icon">▶︎</span>
+          <span class="slot-empty">add a piece of content</span>
+        </div>`;
     }
-    return `<span class="slot-empty">— add the channel —</span>`;
+    const thumb = videoThumb(c.url);
+    return `
+      <a class="thumb" href="${esc(c.url)}" target="_blank" rel="noopener">
+        ${thumb ? `<img src="${thumb}" alt="" loading="lazy">` : `<span class="th-icon">▶︎</span>`}
+        <span class="slot-link">${esc(c.title)}</span>
+      </a>`;
+  }
+
+  // channel half: avatar + channel link, or blank slot
+  function channelHalf(s){
+    if(!s.channelUrl){
+      return `
+        <div class="thumb thumb-empty">
+          <span class="th-icon">◎</span>
+          <span class="slot-empty">add the channel</span>
+        </div>`;
+    }
+    const handle = esc(s.channelUrl.split('/').pop());
+    return `
+      <a class="thumb" href="${esc(s.channelUrl)}" target="_blank" rel="noopener">
+        ${s.channelAvatar ? `<img class="avatar" src="${esc(s.channelAvatar)}" alt="" loading="lazy">` : `<span class="th-icon">◎</span>`}
+        <span class="slot-link">${handle}</span>
+      </a>`;
   }
 
   function render(filter){
@@ -33,18 +64,18 @@
       <article class="source">
         <div class="source-head">
           <span class="source-num">${String(i+1).padStart(2,'0')}</span>
-          <h3>${s.name}</h3>
+          <h3>${esc(s.name)}</h3>
           <span class="source-tag">${LABEL[s.quadrant]||s.quadrant}</span>
         </div>
-        <p class="source-desc">${s.desc}</p>
+        <p class="source-desc">${esc(s.desc)}</p>
         <div class="split">
           <div class="split-half">
             <span class="split-label mono">piece of content</span>
-            <span class="slot">${contentHalf(s.content)}</span>
+            ${contentHalf(s.content)}
           </div>
           <div class="split-half">
             <span class="split-label mono">their channel</span>
-            <span class="slot">${channelHalf(s.channel)}</span>
+            ${channelHalf(s)}
           </div>
         </div>
       </article>`).join('');

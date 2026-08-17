@@ -1,89 +1,58 @@
-// Underrated Media — source data
+// Underrated Media, source data
 // quadrant: 'unseen-quality' | 'seen-quality' | 'unseen-slop' | 'seen-slop'
 //
-// Each source shows TWO halves:
-//   channel   -> the channel's main YouTube URL (or blank to fill in later)
-//   content   -> a SPECIFIC piece of content from that channel (or blank to fill in later)
-//                { title, url }  — url can be a watch or share link
+// Two halves per source:
+//   content  -> a SPECIFIC piece of content { title, url, thumb? }
+//               thumb auto-derives from the video URL if omitted.
+//   channel  -> the channel's YouTube URL + avatar image
 //
-// Leave channel or content empty ("" / null) if you haven't found one yet —
-// the UI will show a blank slot for you to fill.
+// Leave content or channel empty ("") to show a blank slot to fill later.
 
 const SOURCES = [
   {
     name: "Interintellect",
     quadrant: "unseen-quality",
-    channel: "https://www.youtube.com/@interintellect",
+    channelUrl: "https://www.youtube.com/@interintellect",
+    channelAvatar: "https://yt3.googleusercontent.com/V5kzWh0a5c5u6JqSjGuPy1V-f_5y5QpIffNxOHa0ksGFUU-4a6W6ICpstED6RA1DaA6wXT37yQ=s900-c-k-c0x00ffffff-no-rj",
     content: {
       title: "Kevin Kelly: The Art of Living",
       url: "https://youtu.be/pPa2tYDjoXc"
     },
-    desc: "SuperSaloons — long, thoughtful conversations with remarkable minds (this one: Kevin Kelly on designing your own game of life). 2,248 views for a talk this good says everything."
+    desc: "Long, thoughtful conversations. Kevin Kelly on designing your own game of life, at 2,248 views."
   },
   {
     name: "Mercatus Center",
     quadrant: "unseen-quality",
-    channel: "https://www.youtube.com/@MercatusCenter",
+    channelUrl: "https://www.youtube.com/@MercatusCenter",
+    channelAvatar: "https://yt3.googleusercontent.com/5YBtwQbxFquOufNMzt0_TeuUaV8pLuZdyrIEKxX0-oS1ENotDbYCXJanVmL0eUAtlG5dz9s4Vg=s900-c-k-c0x00ffffff-no-rj",
     content: {
       title: "Paul Graham on Ambition, Art, and Evaluating Talent",
       url: "https://www.youtube.com/watch?v=cma-CXWT1F8"
     },
-    desc: "Conversations with Tyler — long-form, deeply interesting interviews. This Paul Graham one (17k views) is exactly the kind of thoughtful exchange the feed never shows you."
+    desc: "Conversations with Tyler. Deep, unhurried interviews. The Paul Graham one sits at 17k views."
   },
   {
     name: "Stanford eCorner",
     quadrant: "unseen-quality",
-    channel: "https://www.youtube.com/@eCorner",
+    channelUrl: "https://www.youtube.com/@eCorner",
+    channelAvatar: "https://yt3.googleusercontent.com/FrI08KCkMoaluAWywjkFSsvH-OHkgIddunJo5sqMppgBDmWpgkRtELsWb0kqe1lUVwOahYaBTQ=s900-c-k-c0x00ffffff-no-rj",
     content: null,
-    desc: "Long, unhurried talks from founders, VCs and builders — Stanford's entrepreneurship archive. Dense, practical, zero hype."
+    desc: "Unhurried talks from founders, VCs and builders. Dense, practical, zero hype."
   },
   {
-    name: "Apple Music (YouTube)",
+    name: "Apple Music",
     quadrant: "unseen-quality",
-    channel: "https://www.youtube.com/@AppleMusic",
+    channelUrl: "https://www.youtube.com/@AppleMusic",
+    channelAvatar: "https://yt3.googleusercontent.com/7i03iZXg95RW7FUl6e2IsKAYW38PYeCLnot68lh1iRWgiPedFUNiPGd-0w00HZOcHXs9tOH3ig=s900-c-k-c0x00ffffff-no-rj",
     content: null,
-    desc: "Beautifully shot live sessions, documentary-style artist films and audio-visual performances. Stunning production, shockingly low viewership."
+    desc: "Beautifully shot live sessions and artist films. Stunning production, low viewership."
   },
   {
     name: "Real Stories",
     quadrant: "unseen-quality",
-    channel: "https://www.youtube.com/@RealStories",
+    channelUrl: "https://www.youtube.com/@RealStories",
+    channelAvatar: "https://yt3.googleusercontent.com/XVsObJGPeyedzNW9FNh5p1nbbxSVy9sjD5nrRnClicpVAAzIqWl0YaQY3QkIi32hOm3zccFXTQ=s900-c-k-c0x00ffffff-no-rj",
     content: null,
-    desc: "Full-length, award-winning documentaries — including Louis Theroux's catalog — that get a fraction of the views their quality warrants."
-  },
-  {
-    name: "Goldman Sachs",
-    quadrant: "unseen-quality",
-    channel: "https://www.youtube.com/@goldmansachs",
-    content: null,
-    desc: "Exchanges, Talks at GS, and genuine economic analysis. Institutions quietly publishing their best thinking in video form."
-  },
-  {
-    name: "FRONTLINE PBS",
-    quadrant: "unseen-quality",
-    channel: "https://www.youtube.com/@frontline",
-    content: null,
-    desc: "Careful, well-researched documentary journalism from an outlet bad at pushing its best work — and peers who undersell themselves."
-  },
-  {
-    name: "Diary of a CEO",
-    quadrant: "unseen-quality",
-    channel: "https://www.youtube.com/@DiaryofaCEO",
-    content: null,
-    desc: "Proper video production for long-form conversations. Beautiful work that still struggles to break out of the podcast niche."
-  },
-  {
-    name: "Kurzgesagt",
-    quadrant: "seen-quality",
-    channel: "https://www.youtube.com/@kurzgesagt",
-    content: null,
-    desc: "Explainer science at its finest — obsessive animation, honest research. Your algorithm has almost certainly shown you this one already."
-  },
-  {
-    name: "Vox",
-    quadrant: "seen-quality",
-    channel: "https://www.youtube.com/@Vox",
-    content: null,
-    desc: "Well-crafted, essay-style video journalism. Big reach, and deservedly so — a good example of the Worth Your Feed corner."
+    desc: "Full-length, award-winning documentaries, including Louis Theroux, at a fraction of their deserved views."
   }
 ];

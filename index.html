@@ -3,8 +3,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Underrated Media — anti-slop you'd never find</title>
-<meta name="description" content="A map of tasteful, well-made content the algorithm won't show you. Cut the slop, find the signal.">
+<title>Underrated Media</title>
+<meta name="description" content="Good content your feed won't show you. Channels and shows worth your time.">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -20,21 +21,19 @@
 
 <main id="top">
 
-  <!-- HEADLINE -->
   <section class="hero">
     <div class="wrap">
       <p class="kicker mono">An index of taste over engagement.</p>
       <h1 class="display">The good stuff<br>your feed <em>won't</em> show you.</h1>
-      <p class="lede">The internet rewards rage and controversy, and buries everything that's patient and well-made. This is a map of that buried layer — content worth your time that you'd never otherwise find.</p>
+      <p class="lede">The feed rewards rage and buries what's patient and well-made. This is a map of that buried layer.</p>
     </div>
   </section>
 
-  <!-- QUADRANT -->
   <section class="map" id="map">
     <div class="wrap">
       <div class="quad">
-        <div class="axis axis-y">quality <span>tasteful → slop</span></div>
-        <div class="axis axis-x">attention <span>unseen → everywhere</span></div>
+        <div class="axis axis-y">quality</div>
+        <div class="axis axis-x">attention</div>
 
         <div class="cell tl highlighted">
           <span class="corner mono">01</span>
@@ -46,32 +45,30 @@
         <div class="cell tr">
           <span class="corner mono">02</span>
           <h3>Worth your feed</h3>
-          <p>Tasteful <em>and</em> seen. The algorithm already pushes these.</p>
+          <p>Tasteful and seen. Your feed already pushes these.</p>
         </div>
 
         <div class="cell bl">
           <span class="corner mono">03</span>
           <h3>Irrelevant</h3>
-          <p>Sloppy and unseen. Nobody cares. Leave it.</p>
+          <p>Sloppy and unseen. Nobody cares. Skip it.</p>
         </div>
 
         <div class="cell br">
           <span class="corner mono">04</span>
           <h3>The slop</h3>
-          <p>Sloppy, everywhere, loud. Rage-bait and AI filler — what we cut through.</p>
+          <p>Sloppy, everywhere, loud. Rage-bait and AI filler.</p>
         </div>
       </div>
       <p class="hint mono">The top-left corner is the point of this site.</p>
     </div>
   </section>
 
-  <!-- SOURCES -->
   <section class="sources" id="sources">
     <div class="wrap">
       <div class="filters">
         <button class="chip active" data-filter="all">All</button>
         <button class="chip" data-filter="unseen-quality">Underrated</button>
-        <button class="chip" data-filter="seen-quality">Worth your feed</button>
       </div>
 
       <div class="list" id="source-list"></div>
@@ -83,7 +80,7 @@
 
 <footer class="foot">
   <div class="wrap">
-    <p class="mono">Underrated Media — an anti-slop index. Nominate a source via <a href="https://github.com/dhrizza/anti-slop" target="_blank" rel="noopener">GitHub</a>.</p>
+    <p class="mono">Underrated Media. An anti-slop index. Nominate a source on <a href="https://github.com/dhrizza/anti-slop" target="_blank" rel="noopener">GitHub</a>.</p>
   </div>
 </footer>
 

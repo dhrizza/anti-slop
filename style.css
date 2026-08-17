@@ -76,7 +76,7 @@ em{font-family:var(--serif);font-style:italic}
 .chip:hover{border-color:var(--ink-strong,#999)}
 .chip.active{background:var(--ink);border-color:var(--ink);color:#fff}
 
-/* source list — editorial rows, hairline dividers */
+/* source list, editorial rows, hairline dividers */
 .source{
   display:block;padding:28px 4px;border-bottom:1px solid var(--line)}
 .source:first-of-type{border-top:1px solid var(--line)}
@@ -88,12 +88,18 @@ em{font-family:var(--serif);font-style:italic}
 
 /* split: content | channel */
 .split{display:grid;grid-template-columns:1fr 1fr;gap:2px;background:var(--line);border:1px solid var(--line)}
-.split-half{background:var(--surface);padding:16px 18px;display:flex;flex-direction:column;gap:8px}
+.split-half{background:var(--surface);padding:16px;display:flex;flex-direction:column;gap:12px}
 .split-label{color:var(--ink-faint);font-family:var(--mono);font-size:.62rem;letter-spacing:.06em;text-transform:uppercase}
-.slot{display:flex;align-items:center;min-height:26px}
-.slot-link{color:var(--ink);text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--line-strong);font-size:.9rem;font-weight:500}
-.slot-link:hover{text-decoration-color:var(--ink)}
-.slot-empty{color:var(--ink-faint);font-family:var(--mono);font-size:.7rem;letter-spacing:.02em;font-style:normal}
+
+/* media cards (video thumb & channel avatar) */
+.thumb{display:block;text-decoration:none}
+.thumb img{width:100%;aspect-ratio:16/9;object-fit:cover;border:1px solid var(--line);border-radius:4px;background:#eceae4}
+.thumb img.avatar{aspect-ratio:1/1;width:56px;border-radius:50%;margin-bottom:8px}
+.thumb-empty{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;height:110px;border:1px dashed var(--line-strong);border-radius:4px;color:var(--ink-faint)}
+.th-icon{font-size:1.1rem;opacity:.6}
+.slot-link{display:block;color:var(--ink);text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--line-strong);font-size:.88rem;font-weight:500;margin-top:8px}
+a.thumb:hover .slot-link{text-decoration-color:var(--ink)}
+.slot-empty{color:var(--ink-faint);font-family:var(--mono);font-size:.68rem;letter-spacing:.02em}
 
 /* footer */
 .foot{padding:34px 0;border-top:1px solid var(--line)}
