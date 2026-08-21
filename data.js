@@ -34,6 +34,14 @@ const SOURCES = [
     content: null
   },
   {
+    name: "St. John's College",
+    quadrant: "unseen-quality",
+    channelUrl: "https://www.youtube.com/@stjohnscollege/videos",
+    channelAvatar: "https://yt3.googleusercontent.com/ytc/AIdro_nVGE-OtdZb5XBrjCAhb_xG-cj2hS62RkNHx1229G_s6yY=s900-c-k-c0x00ffffff-no-rj",
+    comment: "university who's core focus is reading the great books",
+    content: null
+  },
+  {
     name: "Interintellect",
     quadrant: "unseen-quality",
     channelUrl: "https://www.youtube.com/@interintellect",
