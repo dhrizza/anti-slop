@@ -26,6 +26,14 @@
 
 const SOURCES = [
   {
+    name: "Santa Fe Institute",
+    quadrant: "unseen-quality",
+    channelUrl: "https://www.youtube.com/@SFIScience/videos",
+    channelAvatar: "https://yt3.googleusercontent.com/ytc/AIdro_mBc8pGJSj-cDEregnR1JQ4hMGQMbQDagkTt1VxQxENz1Q=s900-c-k-c0x00ffffff-no-rj",
+    comment: "research institution committed to interdisciplinary research",
+    content: null
+  },
+  {
     name: "Interintellect",
     quadrant: "unseen-quality",
     channelUrl: "https://www.youtube.com/@interintellect",
